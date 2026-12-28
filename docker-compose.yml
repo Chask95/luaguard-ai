@@ -1,0 +1,9 @@
+services:
+  luaguard:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./fixtures/sample_b42_mod:/mod:ro
+    command: ["luaguard", "scan", "/mod"]

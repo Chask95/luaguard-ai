@@ -1,0 +1,6 @@
+name=Sample Tracker B42
+id=SampleTrackerB42
+modversion=0.1.0
+poster=missing_poster.png
+icon=icon.png
+description=Sample Build 42 mod fixture exercising static checks.

@@ -1,0 +1,16 @@
+{"case_id": "c01_lg001", "path": "fixtures/eval_suite/bug_lg001_unclosed.lua", "expected_rules": ["LG001"], "description": "Unclosed if/function block"}
+{"case_id": "c02_lg002", "path": "fixtures/eval_suite/bug_lg002_global.lua", "expected_rules": ["LG002"], "description": "Implicit global inside function"}
+{"case_id": "c03_lg003", "path": "fixtures/eval_suite/bug_lg003_lua53.lua", "expected_rules": ["LG003"], "description": "Lua 5.3 integer division operator"}
+{"case_id": "c04_lg003_goto", "path": "fixtures/eval_suite/bug_lg003_goto.lua", "expected_rules": ["LG003"], "description": "Lua 5.2 goto and label"}
+{"case_id": "c05_lg004", "path": "fixtures/eval_suite/bug_lg004_tick.lua", "expected_rules": ["LG004"], "description": "getGridSquare inside OnTick callback"}
+{"case_id": "c06_lg005", "path": "fixtures/eval_suite/bug_lg005_require.lua", "expected_rules": ["LG005"], "description": "Unprotected cross-mod require"}
+{"case_id": "c07_lg006", "path": "fixtures/eval_suite/bug_lg006_b42.lua", "expected_rules": ["LG006"], "description": "Deprecated B41 CreateItem and unguarded player chain"}
+{"case_id": "c08_lg007", "path": "fixtures/eval_suite/bug_lg007_mod", "expected_rules": ["LG007"], "description": "mod.info missing id, versionMin, and icon asset"}
+{"case_id": "c09_lg008", "path": "fixtures/eval_suite/bug_lg008_mod", "expected_rules": ["LG008"], "description": "Undefined getText key"}
+{"case_id": "c10_lg009", "path": "fixtures/eval_suite/bug_lg009_mod", "expected_rules": ["LG009"], "description": "Server script referencing ISPanel"}
+{"case_id": "c11_lg010", "path": "fixtures/eval_suite/bug_lg010_dup_print.lua", "expected_rules": ["LG010"], "description": "Duplicate event add and print in loop"}
+{"case_id": "t01_comments", "path": "fixtures/eval_suite/clean_comments_and_strings.lua", "expected_rules": [], "description": "Comments and strings containing rule patterns must not fire"}
+{"case_id": "t02_scopes", "path": "fixtures/eval_suite/clean_local_scopes.lua", "expected_rules": [], "description": "Locals, params, loop vars, and table writes must not trigger LG002"}
+{"case_id": "t03_pcall", "path": "fixtures/eval_suite/clean_pcall_require.lua", "expected_rules": [], "description": "pcall(require, ...) and vanilla OptionScreens prefix must pass"}
+{"case_id": "t04_modinfo", "path": "fixtures/eval_suite/clean_mod", "expected_rules": [], "description": "Valid Build 42 mod.info with existing icon"}
+{"case_id": "t05_suppress", "path": "fixtures/eval_suite/clean_suppressed.lua", "expected_rules": [], "description": "Inline suppression comment silences LG002"}
